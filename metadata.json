@@ -1,0 +1,6 @@
+{
+  "name": "Wolfgram",
+  "description": "Wolfgram is the next-generation social platform with stories, reels, AR camera lenses, AI assistant, and direct messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
